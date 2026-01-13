@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Utilise ton IP locale pour l'émulateur Android
-const API_URL = 'http://192.168.11.101:3000';
+const API_URL = 'http://20.30.0.170:3000';
 
 const api = axios.create({
     baseURL: API_URL,
